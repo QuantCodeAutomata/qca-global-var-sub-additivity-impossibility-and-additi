@@ -1,0 +1,81 @@
+{
+  "experiment": "exp3_sharpness",
+  "p_boundary": 0.27525512860841106,
+  "example_3_2_1": {
+    "delta_formula": "1 - 2p",
+    "classification": {
+      "max_delta": 0.98,
+      "min_delta": -0.98,
+      "globally_superadditive": false,
+      "globally_subadditive": false,
+      "globally_additive": false,
+      "superadditive_fraction": 0.5,
+      "subadditive_fraction": 0.49504950495049505
+    },
+    "sd_check": {
+      "sd_holds": true,
+      "max_dphi": -5.229310379124141e-07,
+      "phi_limit_at_inf": -0.9995003330834993
+    },
+    "nsd_check": false,
+    "diagnostic_row": {
+      "example": "Example 3.2(1): (X, 1/(1+X))",
+      "direct_superadditive": false,
+      "direct_subadditive": false,
+      "additive_at_p": false,
+      "NSD_check": false,
+      "SD_check": true,
+      "theorem_3.9_verdict": "CONSISTENT",
+      "max_delta": 0.98,
+      "min_delta": -0.98,
+      "super_fraction": 0.5,
+      "sub_fraction": 0.49504950495049505
+    }
+  },
+  "example_3_2_2": {
+    "aggregate_var_formula": "p<=0.5: (6+8p^2)/(9-4p^2); p>0.5: (2-2p(1-p))/(p(1-p))",
+    "sub_additive_interval": [
+      0.27525512860841106,
+      0.5
+    ],
+    "classification": {
+      "max_delta": 3.98039803980398,
+      "min_delta": -1.0,
+      "globally_superadditive": false,
+      "globally_subadditive": false,
+      "globally_additive": false,
+      "superadditive_fraction": 0.7623762376237624,
+      "subadditive_fraction": 0.23267326732673269
+    },
+    "sd_check": {
+      "sd_holds": true,
+      "max_dphi": -5.229310379124141e-07,
+      "phi_limit_at_inf": -0.9995003330834993
+    },
+    "nsd_check": {
+      "nsd_holds": false,
+      "max_residual": 0.25,
+      "max_violation_t": 1.0,
+      "fs_at_t1": 0.5,
+      "prod_fi_at_t1": 0.25
+    },
+    "diagnostic_row": {
+      "example": "Example 3.2(2): ordinal-sum copula",
+      "direct_superadditive": false,
+      "direct_subadditive": false,
+      "additive_at_p": false,
+      "NSD_check": false,
+      "SD_check": true,
+      "theorem_3.9_verdict": "CONSISTENT",
+      "max_delta": 3.98039803980398,
+      "min_delta": -1.0,
+      "super_fraction": 0.7623762376237624,
+      "sub_fraction": 0.23267326732673269
+    }
+  },
+  "theorem_3_9_summary": {
+    "verdict_321": "CONSISTENT",
+    "verdict_322": "CONSISTENT",
+    "interpretation": "NSD+SD are sufficient but not necessary for super-additivity; both examples show mixed behavior consistent with Theorem 3.9 (conditions not met, hence theorem does not guarantee super-additivity)."
+  }
+}

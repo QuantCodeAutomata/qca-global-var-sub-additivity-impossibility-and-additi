@@ -1,0 +1,63 @@
+{
+  "experiment": "exp2_var_superadditivity",
+  "opening_example": {
+    "delta_at_p_1_3": 1.6874999999999998,
+    "paper_min_27_16": 1.6875,
+    "observed_min_delta": 1.6875065422970932,
+    "observed_min_p": 0.33484848484848484,
+    "globally_superadditive": true,
+    "delta_at_p01": 1.9803960594079209,
+    "delta_at_p05": 1.7777777777777777,
+    "delta_at_p09": 5.540166204986151
+  },
+  "example_3_21": {
+    "globally_superadditive": true,
+    "min_delta": 1.3407787901505168,
+    "max_delta": 2.79872467482796,
+    "delta_at_p01": 2.79872467482796,
+    "delta_at_p05": 1.8297084310253524,
+    "delta_at_p09": 1.4113916627956111
+  },
+  "example_3_18": {
+    "globally_superadditive_empirical": true,
+    "delta_positive_fraction": 1.0,
+    "min_delta_empirical": 1.3878059393240711,
+    "max_delta_empirical": 9526.36621644842
+  },
+  "frechet_corollary_311": {
+    "p": 0.9,
+    "thetas": [
+      1.0,
+      1.0
+    ],
+    "lb_alpha_0.5": 180.16657420041562,
+    "lb_alpha_1.0": 0.0,
+    "alpha_0.5_super": true,
+    "alpha_1.0_additive": true
+  },
+  "example_3_31": {
+    "omega_0": 0.6338799473899032,
+    "omega_cases": {
+      "0.3": {
+        "min_delta_empirical": 0.5710539471812071,
+        "max_delta_empirical": 2832.663679818988,
+        "superadditive_fraction": 1.0
+      },
+      "0.6338799473899032": {
+        "min_delta_empirical": 0.7175068918282277,
+        "max_delta_empirical": 2832.466265258831,
+        "superadditive_fraction": 1.0
+      },
+      "2.0": {
+        "min_delta_empirical": 1.2080889902919414,
+        "max_delta_empirical": 2831.658513875686,
+        "superadditive_fraction": 1.0
+      },
+      "5.0": {
+        "min_delta_empirical": 1.889279247687602,
+        "max_delta_empirical": 2829.884691622802,
+        "superadditive_fraction": 1.0
+      }
+    }
+  }
+}

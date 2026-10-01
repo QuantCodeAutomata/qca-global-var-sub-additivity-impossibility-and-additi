@@ -1,0 +1,124 @@
+{
+  "experiment": "exp1_var_subadditivity",
+  "cases": {
+    "Co-monotonic ParetoII(1,1) pair": {
+      "classification": {
+        "max_delta": 0.0,
+        "min_delta": 0.0,
+        "globally_subadditive": true,
+        "globally_superadditive": true,
+        "globally_additive": true,
+        "has_superadditive_level": false
+      },
+      "theorem_2.4": {
+        "vector": "Co-monotonic ParetoII(1,1) pair",
+        "assumption_1.1": true,
+        "comonotonic": true,
+        "globally_subadditive": true,
+        "globally_additive": true,
+        "globally_superadditive": true,
+        "has_superadditive_level": false,
+        "max_delta": 0.0,
+        "min_delta": 0.0,
+        "theorem_2.4_verdict": "CONSISTENT"
+      },
+      "delta_at_p01": 0.0,
+      "delta_at_p05": 0.0,
+      "delta_at_p09": 0.0,
+      "t_at_p09": 18.000000000000004,
+      "var_s_at_p09": 18.000000000000004
+    },
+    "Example 3.2(1): (X, 1/(1+X)) counter-monotonic": {
+      "classification": {
+        "max_delta": 0.98,
+        "min_delta": -0.98,
+        "globally_subadditive": false,
+        "globally_superadditive": false,
+        "globally_additive": false,
+        "has_superadditive_level": true
+      },
+      "theorem_2.4": {
+        "vector": "Example 3.2(1): (X, 1/(1+X)) counter-monotonic",
+        "assumption_1.1": true,
+        "comonotonic": false,
+        "globally_subadditive": false,
+        "globally_additive": false,
+        "globally_superadditive": false,
+        "has_superadditive_level": true,
+        "max_delta": 0.98,
+        "min_delta": -0.98,
+        "theorem_2.4_verdict": "CONSISTENT"
+      },
+      "delta_at_p01": 0.8,
+      "delta_at_p05": 0.0,
+      "delta_at_p09": -0.8,
+      "t_at_p09": 9.900000000000002,
+      "var_s_at_p09": 9.100000000000001
+    },
+    "Independent Cauchy pair (two-sided)": {
+      "classification": {
+        "max_delta": 0.0,
+        "min_delta": 0.0,
+        "globally_subadditive": true,
+        "globally_superadditive": true,
+        "globally_additive": true,
+        "has_superadditive_level": false
+      },
+      "theorem_2.4": {
+        "vector": "Independent Cauchy pair (two-sided)",
+        "assumption_1.1": false,
+        "comonotonic": false,
+        "globally_subadditive": true,
+        "globally_additive": true,
+        "globally_superadditive": true,
+        "has_superadditive_level": false,
+        "max_delta": 0.0,
+        "min_delta": 0.0,
+        "theorem_2.4_verdict": "CONSISTENT"
+      },
+      "delta_at_p01": 0.0,
+      "delta_at_p05": 0.0,
+      "delta_at_p09": 0.0,
+      "t_at_p09": 6.155367074350505,
+      "var_s_at_p09": 6.155367074350505
+    }
+  },
+  "theorem_table": [
+    {
+      "vector": "Co-monotonic ParetoII(1,1) pair",
+      "assumption_1.1": true,
+      "comonotonic": true,
+      "globally_subadditive": true,
+      "globally_additive": true,
+      "globally_superadditive": true,
+      "has_superadditive_level": false,
+      "max_delta": 0.0,
+      "min_delta": 0.0,
+      "theorem_2.4_verdict": "CONSISTENT"
+    },
+    {
+      "vector": "Example 3.2(1): (X, 1/(1+X)) counter-monotonic",
+      "assumption_1.1": true,
+      "comonotonic": false,
+      "globally_subadditive": false,
+      "globally_additive": false,
+      "globally_superadditive": false,
+      "has_superadditive_level": true,
+      "max_delta": 0.98,
+      "min_delta": -0.98,
+      "theorem_2.4_verdict": "CONSISTENT"
+    },
+    {
+      "vector": "Independent Cauchy pair (two-sided)",
+      "assumption_1.1": false,
+      "comonotonic": false,
+      "globally_subadditive": true,
+      "globally_additive": true,
+      "globally_superadditive": true,
+      "has_superadditive_level": false,
+      "max_delta": 0.0,
+      "min_delta": 0.0,
+      "theorem_2.4_verdict": "CONSISTENT"
+    }
+  ]
+}
